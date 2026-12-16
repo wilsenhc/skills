@@ -8,7 +8,7 @@ My personal agent skills, packaged for the [`skills`](https://skills.sh) CLI (`n
 | --- | --- |
 | `commit` | Groups the current changes into logical commits with Conventional Commits messages. |
 | `implementation-plan-iso` | Writes an implementation plan as an ISO/IEC/IEEE 29148:2018 requirements specification with full traceability. |
-| `update-dependencies` | Updates Composer and Node.js dependencies, bumps manifests to the installed versions, reports changes, and plans upgrades to available majors. |
+| `update-dependencies` | Updates Composer, Node.js, Rust (Cargo), and Go dependencies, bumps manifests to the installed versions, reports changes, CVEs fixed or still affecting, and plans upgrades to available majors. |
 
 ## Install
 
@@ -33,7 +33,7 @@ npx skills add . -g --all
 ## Requirements
 
 - `commit` writes commits only when explicitly invoked, never pushes, and uses Conventional Commits.
-- `update-dependencies` expects Composer and/or a Node.js project using npm, bun, or pnpm.
+- `update-dependencies` expects Composer, a Node.js project using npm, bun, or pnpm, a Rust Cargo project, or a Go module.
 
 ## Security
 
