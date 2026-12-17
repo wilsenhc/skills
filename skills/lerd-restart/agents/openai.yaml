@@ -1,0 +1,3 @@
+interface:
+  display_name: "Lerd Restart"
+  short_description: "Restart a lerd project's site, services, and workers"
